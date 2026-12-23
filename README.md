@@ -1,6 +1,6 @@
 <!--
   GitHub Profile README — Shah Fahad (@shahfahadpro)
-  Confirm before relying on live: telc year, and portfolio anchors (/en/#experience, /en/#projects).
+  Confirm before relying on live: telc year, and portfolio anchors (/en/#experience, /en/#work).
   Comments never show on your profile.
 -->
 
@@ -15,8 +15,8 @@
 <a href="https://www.linkedin.com/in/shahfahadpro"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="mailto:shahfahad746@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 <a href="https://shahfahadpro.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0f766e?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
-<a href="https://shahfahadpro.vercel.app/shah_fahad_cv_en"><img src="https://img.shields.io/badge/CV_(EN)-6b5836?style=for-the-badge&logo=readdotcv&logoColor=white"/></a>
-<a href="https://shahfahadpro.vercel.app/shah_fahad_cv_de"><img src="https://img.shields.io/badge/Lebenslauf_(DE)-6b5836?style=for-the-badge&logo=readdotcv&logoColor=white"/></a>
+<a href="https://shahfahadpro.vercel.app/shah_fahad_cv_en.pdf"><img src="https://img.shields.io/badge/CV_(EN)-6b5836?style=for-the-badge&logo=readdotcv&logoColor=white"/></a>
+<a href="https://shahfahadpro.vercel.app/shah_fahad_cv_de.pdf"><img src="https://img.shields.io/badge/Lebenslauf_(DE)-6b5836?style=for-the-badge&logo=readdotcv&logoColor=white"/></a>
 
 </div>
 
@@ -28,7 +28,7 @@
 
 | 📊 Performance | 🧩 Code Quality | 👥 Team |
 |:---:|:---:|:---:|
-| **+45** Lighthouse (35→80) | **−40%** duplicate code | Led a **3-engineer** team |
+| **+45** Lighthouse (35→80) | **−40%** duplicate code | Co-led a **3-engineer** team |
 
 </div>
 
@@ -38,11 +38,11 @@
 
 I'm a fullstack software engineer based in Frankfurt with 5+ years building production web applications end to end, from database and API to the interface users actually touch. My core is React, TypeScript, and Node.js, with a strong focus on performance and clean, reusable frontend architecture. I'm currently doing an M.Sc. in Web & Data Science at the University of Koblenz, gradually moving from fullstack toward data and AI.
 
-**Languages:** English (C1) · German ([telc B1](https://results.telc.net/vb?credential=telc-fNXvSpc), improving) · Urdu · Hindi · Pashto (native)
+**Languages:** English (C1) · German ([telc B1 certified](https://results.telc.net/vb?credential=telc-fNXvSpc), B2 in progress) · Urdu · Hindi · Pashto (native)
 
 - 🧩 I design reusable component libraries and design systems that scale across teams.
 - ⚡ Performance is a focus for me: bundle size, rendering, and load times.
-- 🤖 I've integrated the Claude & OpenAI APIs into production workflows.
+- 🤖 I've built 5 AI use cases with OpenClaw, cutting time on routine tasks by 30%.
 - 💬 Ask me about React architecture, TypeScript, performance, and design systems.
 
 <br/>
@@ -130,7 +130,7 @@ I'm a fullstack software engineer based in Frankfurt with 5+ years building prod
 | **Online Learning Platform** <br/><sub>Qureos · 2022</sub> | Course-based learning platform with authentication, role-based access, and separate admin and student portals. Worked frontend and backend. | `Next.js` `NestJS` `MongoDB` | Archived |
 | **Cross-Platform Real Estate App** <br/><sub>ReboGateway, via AlgoRack · 2020 to 2022</sub> | Real-estate app for web and mobile (iOS and Android) with a payment gateway integration. Built as part of the AlgoRack engineering team. | `Angular` `NativeScript` | 🔗 [Live](https://pro.rebogateway.com/) |
 
-<sub>🔗 &nbsp;Full case studies with more detail on my [portfolio »](https://shahfahadpro.vercel.app/en/#projects)</sub>
+<sub>🔗 &nbsp;Full case studies with more detail on my [portfolio »](https://shahfahadpro.vercel.app/en/#work)</sub>
 
 <br/>
 
